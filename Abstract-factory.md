@@ -41,3 +41,10 @@ Advantages:
 Disadvantages:
 
 + It is hard to add/remove support for new/existing product types. For example, if we add AbstractProductC - we need to modify all existing concrete factories in our system.
+
+***
+
+**TODO Project example explained:**
+
+
+
