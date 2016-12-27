@@ -1,9 +1,7 @@
-
 ![](https://github.com/kotovdv/Design-patterns-practise/blob/master/images/abstract_factory.png)
 
 # Overall information
 Creational pattern.
-
 
 Provides interface, that is responsible for creation of family of related objects. 
 On image above, interface AbstractFactory has two methods:
