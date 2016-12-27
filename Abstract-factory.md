@@ -27,15 +27,17 @@ Based on given example, it would be invalid to use such combination, and as long
 
 ***
 
-Advantages:
+_Advantages_:
 
-+ It is easy to add new family of related products in our system. (e.g. ConcreteFactory3 with ProductA3 and ProductB3)
-+ Client code does not depend upon any concrete implementation, thus allowing us to reuse this code for any existing family of products with ease
-+ Client code does not care about products compatibility, concrete factories do.
+`+` It is easy to add new family of related products in our system. (e.g. ConcreteFactory3 with ProductA3 and ProductB3)
 
-Disadvantages:
+`+` Client code does not depend upon any concrete implementation, thus allowing us to reuse this code for any existing family of products with ease
 
-+ It is hard to add/remove support for new/existing product types. For example, if we add AbstractProductC - we need to modify all existing concrete factories in our system.
+`+` Client code does not care about products compatibility, concrete factories do.
+
+_Disadvantages_:
+
+`-` It is hard to add/remove support for new/existing product types. For example, if we add AbstractProductC - we need to modify all existing concrete factories in our system.
 
 ***
 
