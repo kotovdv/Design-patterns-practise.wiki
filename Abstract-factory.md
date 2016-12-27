@@ -73,7 +73,7 @@ And we have two implementations of this AbstractFactory
 * RandomLocalDateSelectorFactory - providing us with **LocalDateRange** and **RandomLocalDateSelector**
 
 These two concrete factories provide us with compatible and logically valid combination of Range and Selector objects. 
-As it can be seen mixing these Ranges and Selectors, for example IntegerRange with RandomLocalDateSelector would lead to ClassCastExceptions in runtime. 
+As it can be seen mixing these Ranges and Selectors, for example IntegerRange with RandomLocalDateSelector would lead to ClassCastExceptions at runtime. 
   
 
 
