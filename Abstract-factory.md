@@ -1,10 +1,7 @@
 
 ![](https://github.com/kotovdv/Design-patterns-practise/blob/master/images/abstract_factory.png)
 
-**Overall information:**
-***
-
-<br>
+# Overall information
 Creational pattern.
 
 
@@ -16,7 +13,7 @@ On image above, interface AbstractFactory has two methods:
 
 As you can see, products, that are created by AbstractFactory interface, are hidden behind their interfaces as well. In such scenario, Client class, that uses AbstractFactory interface is not linked to any particular implementation of  an interface AbstractProductA or AbstractProductB. 
 
-Concrete factories produce concrete products, i.e. ConcreteFactory1 produces ProductA1 and ProductB1 on corresponding method calls. Such concrete factories take responsibility to produce logically valid combinations of products, such as 
+Concrete factories produce concrete products, i.e. ConcreteFactory1 produces ProductA1 and ProductB1 on corresponding method calls. Such concrete factories take responsibility to produce logically valid and compatible combinations of products, such as 
 
 ProductA1 + ProductB1
 <br>
@@ -44,7 +41,39 @@ Disadvantages:
 
 ***
 
-**TODO Project example explained:**
+# Project example: 
 
+At this project we have the following model:
+
+Abstract factory has two so-called "products":
+
+**1. Range** - represents abstract range of values of some abstract type T.
+
+ * IntegerRange - representing range of Integer values
+
+ * LocalDateRange - representing range of LocalDate values 
+
+
+**2. Selector** - represents some logic for selecting value across given **Range**.
+
+ * RandomIntegerSelector - selects random Integer value from given **IntegerRange**
+
+ * RandomLocalDateSelector - selects random LocalDate value from given **LocalDateRange**
+
+
+Thus, **AbstractFactory** interface has two methods:
+
+* createRange(T from, T to) : T
+* createSelector() : Selector< T >
+
+
+And we have two implementations of this AbstractFactory
+
+* RandomIntegerSelectorFactory - providing us with **IntegerRange** and **RandomIntegerSelector**
+* RandomLocalDateSelectorFactory - providing us with **LocalDateRange** and **RandomLocalDateSelector**
+
+These two concrete factories provide us with compatible and logically valid combination of Range and Selector objects. 
+As it can be seen mixing these Ranges and Selectors, for example IntegerRange with RandomLocalDateSelector would lead to ClassCastExceptions in runtime. 
+  
 
 
