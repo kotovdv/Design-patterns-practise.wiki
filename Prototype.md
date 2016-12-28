@@ -1,1 +1,1 @@
-TODO
+![](https://github.com/kotovdv/Design-patterns-practise/blob/master/images/prototype.png)
