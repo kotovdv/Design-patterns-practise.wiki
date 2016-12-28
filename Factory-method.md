@@ -32,3 +32,39 @@ Forces to inherit from parent class each time we need to introduce new type of p
 ***
 
 # Project example: 
+
+At this project we have the following model:
+
+
+**1. Serializer** - abstract class, that is responsible for serializing Map<String,String> values into file.\
+
+Has only one public method which is:
+
+**serializeData(pathToData: String, values: Map<String,String>)**
+
+This class has so-called factory method 
+
+ **prepareData(data : Map<String,String>): Document**
+
+This factory method is implemented in **Serializer** subclasses:
+
+* **JsonSerializer** - returns **JsonDocument**, representing given data
+
+* **YamlSerializer** - returns **YamlDocument**, representing given data
+
+
+**2. Document** - represents some abstract format of storing Map of String to String values.
+
+ Has getContent() method, which returns data as solid **String** value.
+
+* **YamlDocument** - returns Yaml representation upon **getContent()** call
+
+* **JsonDocument** - returns Json representation upon **getContent()** call
+
+<br>
+<br>
+As it can be seen, **Serializer** class has it's own logic, that is responsible for
+* Creating file for future serialized value
+* Saving **Document** data in previously created file.
+
+Factory method - **prepareData** is only responsible for producing valid **Document** object, based on concrete **Serializer** implementation used at runtime.
