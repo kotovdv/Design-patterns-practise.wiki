@@ -25,8 +25,39 @@ _Disadvantages_:
 
 # Project example: 
 
+At this project we have the following model:
+
+**Shape** - interface, that has only one method called **copy**, which returns copy of underlying object upon call.
+
+**Shape** interface is implemented by three classes:
+
+* **Circle** - representation of circle shape.
+* **Square** - representation of square shape.
+* **Rectangle** - representation of rectangle shape.
+
+**ShapesTemplatesFactory** - class, that is responsible for creating new instances of shapes, based on given templates. 
 
 
+Upon creating new **ShapesTemplatesFactory** user passes templates for **Square**, **Rectangle** and **Circle** to factory via constructor.  Later on these objects are used as templates for creating new instances of these shapes. Has three methods:
+
+* **buildSquare : Square** - returns object, based on squareTemplate via **squareTemplate.copy()** method call.
+
+
+* **buildRectangle : Rectangle** - returns object, based on rectangleTemplate via **rectangleTemplate.copy()** method call.
+
+* **buildCircle : Circle** - returns object, based on circleTemplate via **circleTemplate.copy()** method call.
+
+
+**ShapeEditorClient** - class, that performs some portion of work, using prototypes from **ShapesTemplatesFactory**.
+In our case it builds the following shapes:
+
+* **big red circle**
+* **medium green square**
+* **small blue rectangle**
+
+As it can be seen, instead of creating new object every time, this client operates on **ShapesTemplatesFactory**, which returns copies of predefined objects.
+
+Even though it is a very simple example, it demonstrates basic concepts of **Prototype** pattern usage.
 
 
 
