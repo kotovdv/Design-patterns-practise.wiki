@@ -4,7 +4,7 @@
 Structural pattern
 
 Allows to introduce new functionality to existing classes without changing them directly.
-New functionality is added by so-called **Decorators**. They implement **Component** interface and they also contain link to another **Component** inside of them. When **Component** methods are called on such **Decorator**, it performs it's job and then redirects this call to the **Component** that is located inside of him. Sooner or later such redirections will lead to the original **ConcreteComponent**.
+New functionality is added by so-called **Decorators**. They implement **Component** interface and they also contain link to another **Component** inside of them. When **Component** methods are called on such **Decorator**, it performs it's job and then redirects this call to the **Component** that is located inside of him. Such chain of calls should always end up in **ConcreteComponent**.
 
 
 ***
