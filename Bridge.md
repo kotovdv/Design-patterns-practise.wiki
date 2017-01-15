@@ -30,7 +30,7 @@ Assuming that we might have the following hierarchy of elements.
 
 And if the new element will appear, we will just introduce new subclass of **UiElement** class. This will work as long as there is only one axis of change (which represents possible elements at UI form). 
 
-Right now this application only support one platform (let's say Windows), but what if we want to introduce new platform (for example Linux)? Each subclass from **UiElement** will also have 2 more subclasses, representing each available platform, like **TableUiElement** -> **WindowsTableUiElement** and ** LinuxTableUiElement**. 
+Right now this application only support one platform (let's say Windows), but what if we want to introduce new platform (for example Linux)? Each subclass from **UiElement** will also have 2 more subclasses, representing each available platform, like **TableUiElement** -> **WindowsTableUiElement** and **LinuxTableUiElement**. 
 
 Such structure will contain just huge amount of classes, comparing to structure, presented in **Bridge** pattern.
 
