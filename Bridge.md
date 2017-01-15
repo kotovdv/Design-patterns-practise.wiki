@@ -12,9 +12,9 @@ _Advantages_:
 
 `+` Decouples **Abstraction** from **Implementation**, allowing to change them independently. 
 
-`+` Reduces complexity of class hierarchy. 
+`+` Reduces complexity of class hierarchy when faced with multiple axis of changes in domain model. 
 
-When faced with multiple axis of changes, allows to reduce amount of classes required to represent each possible combination. Let's say we have an UI application, that is responsible for drawing client's report.
+Let's say we have an UI application, that is responsible for drawing client's report.
 
 At UI we have the following elements: 
 
@@ -68,6 +68,8 @@ In existing structure it is very easy to produce every possible combination of A
 * `new Bus(new DieselEngine())` instead of creating `DieselBus`
 * `new Bus(new ElectricEngine())` instead of creating `ElectricBus`
 * `new Truck(new DieselEngine())` instead of creating `DieselTruck` and so on...
+
+Introducing new type of `Engine` will not force us to create a subclass for each type of `Automobile` if we use **Bridge** pattern right here.
 
 
 
