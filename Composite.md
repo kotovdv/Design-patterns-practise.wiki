@@ -27,7 +27,7 @@ In this project we have example with the following model:
 Contains two methods :
 
 * **switchState()** - Turns on/off the light
-* **setColor(color : RgbColor) - Sets given color to a light source.
+* **setColor(color : RgbColor)** - Sets given color to a light source.
 
 **LightSource** is implemented by two classes:
 
