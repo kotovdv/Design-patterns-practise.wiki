@@ -31,7 +31,8 @@ Contains two methods :
 
 **LightSource** is implemented by two classes:
 
-**Bulb** - individual component (Analog of **Leaf** class)
-**IlluminationPlate** - composite class, might contain other **IlluminationPlate**s inside of it, as well as **Bulb**s.
+* **Bulb** - individual component (Analog of **Leaf** class)
+
+* **IlluminationPlate** - composite class, might contain other **IlluminationPlate**s inside of it, as well as **Bulb**s.
 
 If the structure is organized in the following way, client does not care if he's working with a individual bulb, or a whole illumination system, that contains hundreds of bulbs. 
