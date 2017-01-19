@@ -7,8 +7,6 @@ Provides an interface for creating copies of existing objects. Instances of clas
 
 ***
 
-
-**IN PROGRESS**
 _Advantages_:
 
 `+` Allows to copy existing object without knowing their concrete class (might be hidden behind interface or abstract class) or how they were created.
