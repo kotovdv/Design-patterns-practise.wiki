@@ -23,9 +23,9 @@ Abstract class **TextAnalyzer** which has a template method **analyzeText(text :
 
 Besides **templateMethod** itself, it also has two abstract methods:
 
-* **filterWords(words : Collection<String>): Collection<String> - returns filtered collection
+* **filterWords(words : Collection<String>): Collection<String>** - returns filtered collection
 
-* **countWordsFrequency(words : Collection<String) :Map<String,Long> - returns information about words frequency
+* **countWordsFrequency(words : Collection<String) :Map<String,Long>** - returns information about words frequency
 
 These methods are parts of **templateMethod** flow. Each subclass of **TextAnalyzer** will provide their own implementation for these methods.  
 
