@@ -10,4 +10,24 @@ Defines the skeleton of some algorithm within **AbstractClass**. As it can be se
 
 _Advantages_:
 
-`+` Ensures algorithm's skeleton stays unchanged for all the subclasses, allowing them to override only particular steps of the algorithm.
+`+` Favors code reusage, since global algorithm is already defined inside of an **AbstractClass** (might be declared as final to ensure it's immutability), and subclasses will only have to implement certain algorithm steps.
+
+
+***
+
+# Project example: 
+
+At this project we have the following model:
+
+Abstract class **TextAnalyzer** which has a template method **analyzeText(text : String) : Report**. This method performs some analysis on text, that is given to **analyzeText** method and produces some abstract **Report**, which contains information about text, that was analyzed, words count and words frequency.
+
+Besides **templateMethod** itself, it also has two abstract methods:
+
+* **filterWords(words : Collection<String>): Collection<String> - returns filtered collection
+
+* **countWordsFrequency(words : Collection<String) :Map<String,Long> - returns information about words frequency
+
+These methods are parts of **templateMethod** flow. Each subclass of **TextAnalyzer** will provide their own implementation for these methods.  
+
+ 
+
