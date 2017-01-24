@@ -31,6 +31,6 @@ These methods are parts of **templateMethod** flow. Each subclass of **TextAnaly
 
 As an example i've made a subclass called **AlphabeticalTextAnalyzer** which implements these two methods in the following manner:
 
-* **filterWords** - removes any non-character symbols from the words. Words that consisted solely from the non-character symbols are not copied into filtered collection.
+* **filterWords** - removes any non-character symbols from the words (Words that consisted solely from the non-character symbols are not copied into filtered collection).
 
 * **countWordsFrequency** - case-insensitively counts each word's frequency 
