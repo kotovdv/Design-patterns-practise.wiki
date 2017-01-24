@@ -10,4 +10,4 @@ Defines the skeleton of some algorithm within **AbstractClass**. As it can be se
 
 _Advantages_:
 
-`+` Ensures algorithm's skeleton stays unchanged for all the subclasses, allowing them to override only particular parts of the algorithm.
+`+` Ensures algorithm's skeleton stays unchanged for all the subclasses, allowing them to override only particular steps of the algorithm.
