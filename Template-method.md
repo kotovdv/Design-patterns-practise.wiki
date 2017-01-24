@@ -29,5 +29,8 @@ Besides **templateMethod** itself, it also has two abstract methods:
 
 These methods are parts of **templateMethod** flow. Each subclass of **TextAnalyzer** will provide their own implementation for these methods.  
 
- 
+As an example i've made a subclass called **AlphabeticalTextAnalyzer** which implements these two methods in the following manner:
 
+* **filterWords** - removes any non-character symbols from the words. Words that consisted solely from the non-character symbols are not copied into filtered collection.
+
+* **countWordsFrequency** - case-insensitively counts each word's frequency 
