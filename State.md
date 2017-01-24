@@ -16,6 +16,7 @@ _Advantages_:
 
 `+` Since each one of these states implement the same interface **State**, we can add new type of states freely without need to change **Context** class.
 
+***
 
 # Project example: 
 
