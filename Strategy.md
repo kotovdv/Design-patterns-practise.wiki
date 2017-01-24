@@ -32,4 +32,4 @@ To construct **WordCounter** instance we should pass it a **Tokenizer** implemen
 
 Depending on concrete file it might be better to stick either with one or another. (e.g. for a large file it might be better to use **StreamTokenizer** since it might not fit into allocated memory). 
 
-Client is able to construct **WordCounter** instance with any **Tokenizer** implementation, depending on concrete case. 
+Client is able to construct **WordCounter** instance with any **Tokenizer** implementation, depending on concrete case. Moreover, he can implement his own Tokenizer and use it withing **WordCounter** without changing **WordCounter**'s code at all.
