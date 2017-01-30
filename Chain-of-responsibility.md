@@ -38,5 +38,25 @@ else if (secondHandler.canHandle()){
 
 # Project example: 
 
-TODO
+At this project we have the following model:
+
+We have a **RequestHandler** interface, which has the following methods:
+
+* **shouldHandle(request : Request) : boolean** - Determines if the request should be handled by this RequestHandler
+
+* **handle(request : Request)** - Handles request
+
+
+Classes, which implement that interface, are going to chained.
+
+Some concrete implementations of it:
+
+* **AuthenticationRequestHandler** - Checks if the user, which performs request should be authorized or not. If user does not have rights for this action - throws an exception.
+
+* **EncodingRequestHandler** - Checks if this request's content should be encoded. If it does, encodes it.
+
+* **LoggingRequestHandler** - Logs information about request.
+
+* **RequestHandlerPipeline** - While not having any handling logic on its own, provides **Composite** like structure to combine other **RequestHandler**s into collections.
+
  
