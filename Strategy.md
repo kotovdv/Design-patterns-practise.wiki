@@ -9,9 +9,9 @@ Allows to define family of alghorithms, encapsulating each one of them in stand 
 
 _Advantages_:
 
-'+' Allows to interchange **Strategy** implementations in **Context** classes during runtime.
+`+` Allows to interchange **Strategy** implementations in **Context** classes during runtime.
 
-'+' Allows to introduce/remove  **Strategy** implementations without changing client's code, since client only knows about common **Strategy** interface and not concrete implementations.
+`+` Allows to introduce/remove  **Strategy** implementations without changing client's code, since client only knows about common **Strategy** interface and not concrete implementations.
 
 ***
 
