@@ -19,7 +19,7 @@ Depending on concrete implementation client's call might be handled by zero, one
 
 _Advantages_:
 
-* Simplifies client's code by decoupling concrete **Handlers** from it. Client does not need to mess code up with complicated conditions like 
+`+` Simplifies client's code by decoupling concrete **Handlers** from it. Client does not need to mess code up with complicated conditions like 
 
 ```
 if(firstHandler.canHandle()){
@@ -32,7 +32,7 @@ else if(secondHandler.canHandle()){
 
 ```
 
-* Allows to add additional handling functionality dynamically by adding new **Handlers** in **chain**
+`+` Allows to add additional handling functionality dynamically by adding new **Handlers** in **chain**
 
 
 ***
