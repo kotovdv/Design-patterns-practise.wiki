@@ -28,7 +28,7 @@ At this project we have the following model:
 
 We have **PostOffice** class, which would be our **Subject**. **PostOffice** is able to store mail, which gets there from time to time. Besides storing mail, **PostOffice** has regular visitors in the shape of **PostOfficeVisitor** instances (our **Observer**s).
 
-When new mail gets to the **PostOffice** every assigned **PostOfficeVisitor** gets notified about it. When notified, ** PostOfficeVisitor** checks if **PostOffice** has mail for them, and if it does, visitor picks it up.
+When new mail gets to the **PostOffice** every assigned **PostOfficeVisitor** gets notified about it. When notified, **PostOfficeVisitor** checks if **PostOffice** has mail for them, and if it does, visitor picks it up.
 
 
 
