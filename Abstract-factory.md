@@ -35,9 +35,7 @@ _Advantages_:
 
 `+` Client code does not care about products compatibility, concrete factories do.
 
-_Disadvantages_:
-
-`-` It is hard to add/remove support for new/existing product types. For example, if we add AbstractProductC - we need to modify all existing concrete factories in our system.
+`Note` It is hard to add/remove support for new/existing product types. For example, if we add AbstractProductC - we need to modify all existing concrete factories in our system.
 
 ***
 
