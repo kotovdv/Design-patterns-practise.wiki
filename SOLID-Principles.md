@@ -1,4 +1,6 @@
-**Single responsibility principle** - class should only have one reason to change. 
+# **Single responsibility principle** 
+
+_A class should have only one reason to change._ 
 
 Let's say we have a class, which has two responsibilities:
 
