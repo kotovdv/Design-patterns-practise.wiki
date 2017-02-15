@@ -96,7 +96,11 @@ public void doSomething(Fruit fruit) {
 
 _Subtypes must be substitutable for their base types._
 
-TODO Working on it
+Which means that anywhere in our code where we operate on some base types -  we should be able to substitute any subclass of base type and it should not violate the logic of how code should work.
+
+TODO 
+
+
 
 
 
