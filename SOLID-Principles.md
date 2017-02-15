@@ -26,9 +26,11 @@ _Software entities (classes, modules, functions, etc.) should be open for extens
 
 This princple encourages us to use polymorphism in our design. Our classes should mainly operate on interfaces/abstract classes to ensure that if we add new subtype of some basic class - we will not need to modify client's code. Such approach makes our system extensible (open for extension) for new functionality and it also protects client's code from being changed by such extensions (closed from modification).
 
-Common example of OCP violation is switch-case usage. 
+Common example of OCP violation is **careless switch-case** usage. 
 
 Let's say we have a system, which operates with fruits.
+
+It is not uncommon to see the following piece of code in your system:
 
 ```
 public void doSomething(Fruit fruit)
@@ -52,7 +54,7 @@ public void doSomething(Fruit fruit)
 }
 ```
 
-And if you are very unlucky -  these switch cases might be literally everywhere in your system.
+And if you are very unlucky -  these switch cases might be literally everywhere.
 
 So what is so bad about that situation?
 
