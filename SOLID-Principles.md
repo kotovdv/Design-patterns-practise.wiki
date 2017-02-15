@@ -92,6 +92,11 @@ public void doSomething(Fruit fruit) {
 ```
 
 
+#  **Liskov Substitution Principle**
+
+_Subtypes must be substitutable for their base types._
+
+TODO Working on it
 
 
 
