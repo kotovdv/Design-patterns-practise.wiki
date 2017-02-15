@@ -24,7 +24,7 @@ Best way to avoid this is to separate these responsibilities into two different 
 
 _Software entities (classes, modules, functions, etc.) should be open for extension, but closed for modification._
 
-This princple encourages us to use polymorphism in our design. Our classes should mainly operate on interfaces/abstract classes to ensure that if we add new subtype of some basic class - we will not need to modify client's code. Such approach makes our system extensible (open) for new functionality and it also protects client's code from being changed by such extensions.
+This princple encourages us to use polymorphism in our design. Our classes should mainly operate on interfaces/abstract classes to ensure that if we add new subtype of some basic class - we will not need to modify client's code. Such approach makes our system extensible (open for extension) for new functionality and it also protects client's code from being changed by such extensions (closed from modification).
 
 Common example of OCP violation is switch-case usage. 
 
